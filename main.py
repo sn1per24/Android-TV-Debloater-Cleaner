@@ -19,7 +19,7 @@ import customtkinter as ctk
 # Константы
 # ---------------------------------------------------------------------------
 APP_TITLE = "Android & TV Debloater Cleaner"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 
 
 def _find_adb():
@@ -502,15 +502,14 @@ class DebloaterApp(ctk.CTk):
             row=0, column=0, columnspan=2, padx=15, pady=(15, 5), sticky="w"
         )
 
-        self.entry_wifi = ctk.CTkEntry(wifi_frame, placeholder_text="192.168.10.23:5555")
-        self.entry_wifi.insert(0, "192.168.10.23:5555")
+        self.entry_wifi = ctk.CTkEntry(wifi_frame, placeholder_text="Например: 192.168.1.100:5555")
         self.entry_wifi.grid(row=1, column=0, padx=15, pady=5, sticky="ew")
 
         self.btn_connect_wifi = ctk.CTkButton(
             wifi_frame, text="Подключить по Wi-Fi", command=self._connect_wifi
         )
         self.btn_connect_wifi.grid(row=1, column=1, padx=15, pady=5)
-        self._tooltip(self.btn_connect_wifi, "adb connect <IP:порт> — подключение по сети (по умолчанию 192.168.10.23:5555)")
+        self._tooltip(self.btn_connect_wifi, "adb connect <IP:порт> — подключение по сети")
 
         # Paring Android 11+
         pair_frame = ctk.CTkFrame(tab)
