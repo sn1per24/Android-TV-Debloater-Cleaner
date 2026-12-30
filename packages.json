@@ -1,0 +1,401 @@
+{
+  "google_android_tv": [
+    {
+      "package": "com.google.android.tvrecommendations",
+      "name": "Рекомендации и баннеры Google TV",
+      "description": "Отвечает за показа баннеров и рекомендаций контента на главном экране Android TV.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.partnersetup",
+      "name": "Настройка партнёров Google",
+      "description": "Рекламная настройка партнёрских сервисов Google при первой загрузке.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.feedback",
+      "name": "Обратная связь и отчёты Google",
+      "description": "Отправка отчётов об ошибках и телеметрии в Google.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.backdrop",
+      "name": "Скринсейвер/заставка Google",
+      "description": "Заставка с подгрузкой фото из сети. Тратит трафик и ресурсы.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.play.games",
+      "name": "Google Play Игры",
+      "description": "Игровой сервис Google. Не нужен, если вы не играете в игры из Play Маркета.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.videos",
+      "name": "Google Фильмы / TV",
+      "description": "Магазин и проигрыватель фильмов Google. Не нужен, если используете другие приложения.",
+      "safety": "Осторожно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.music",
+      "name": "Google Музыка",
+      "description": "Музыкальный сервис Google. Обычно не используется на ТВ.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.marvin.talkback",
+      "name": "TalkBack (озвучивание экрана)",
+      "description": "Сервис озвучивания для слабовидящих. Не нужен, если не используете озвучку.",
+      "safety": "Осторожно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.apps.mediashell",
+      "name": "Встроенный Chromecast (MediaShell)",
+      "description": "Трансляция с телефона на ТВ. Удаляйте, только если не планируете транслировать контент.",
+      "safety": "Осторожно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.onetimeinitializer",
+      "name": "Одноразовый инициализатор Google",
+      "description": "Запускается один раз при первой настройке. Больше не нужен.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.tv.bugreportsender",
+      "name": "Отправитель отчётов об ошибках TV",
+      "description": "Отправка отчётов об ошибках системы Android TV.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.katniss",
+      "name": "Голосовой ассистент Google",
+      "description": "Голосовой поиск и управление. Может быть связан с микрофоном пульта.",
+      "safety": "Осторожно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.leanbacklauncher.recommendations",
+      "name": "Рекомендации Leanback Launcher",
+      "description": "Баннеры рекомендаций в стандартном лаунчере Android TV.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.gms.location.history",
+      "name": "История местоположения Google",
+      "description": "Сбор и отправка истории ubicación в Google.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    },
+    {
+      "package": "com.google.android.backdrop",
+      "name": "Backdrop (заставка с фото из сети)",
+      "description": "Заставка экрана блокировки с загрузкой изображений из интернета.",
+      "safety": "Безопасно",
+      "category": "google_android_tv"
+    }
+  ],
+  "xiaomi_miui": [
+    {
+      "package": "com.xiaomi.msa",
+      "name": "MIUI System Ads (MSA)",
+      "description": "Система рекламы MIUI. Показывает объявления в настройках и приложениях.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    },
+    {
+      "package": "com.miui.analytics",
+      "name": "MIUI Analytics",
+      "description": "Сбор аналитики и данных использования устройства Xiaomi.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    },
+    {
+      "package": "com.joyose.android",
+      "name": "Joyose (рекламный сервис Xiaomi)",
+      "description": "Рекламный и аналитический сервис Xiaomi.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    },
+    {
+      "package": "com.miui.daemon",
+      "name": "MIUI Daemon",
+      "description": "Фоновый демон MIUI для обслуживания рекламных и аналитических сервисов.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    },
+    {
+      "package": "com.yellowpage",
+      "name": "Yellow Pages (Жёлтые страницы)",
+      "description": "Справочник и поиск организаций Xiaomi.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    },
+    {
+      "package": "com.xiaomi.bugreport",
+      "name": "Отчёт об ошибках Xiaomi",
+      "description": "Отправка отчётов об ошибках в Xiaomi.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    },
+    {
+      "package": "com.xiaomi.browser",
+      "name": "Браузер Xiaomi (Mi Browser)",
+      "description": "Предустановленный браузер Xiaomi с рекламой.",
+      "safety": "Безопасно",
+      "category": "xiaomi_miui"
+    }
+  ],
+  "honor_huawei": [
+    {
+      "package": "com.huawei.hwid",
+      "name": "Huawei ID",
+      "description": "Учётная запись Huawei. Не нужен, если не используете сервисы Huawei.",
+      "safety": "Осторожно",
+      "category": "honor_huawei"
+    },
+    {
+      "package": "com.huawei.hianalytics",
+      "name": "Huawei Analytics",
+      "description": "Сбор аналитики Huawei.",
+      "safety": "Безопасно",
+      "category": "honor_huawei"
+    },
+    {
+      "package": "com.hihonor.hwid",
+      "name": "Honor ID",
+      "description": "Учётная запись Honor.",
+      "safety": "Осторожно",
+      "category": "honor_huawei"
+    },
+    {
+      "package": "com.hihonor.hianalytics",
+      "name": "Honor Analytics",
+      "description": "Сбор аналитики Honor.",
+      "safety": "Безопасно",
+      "category": "honor_huawei"
+    }
+  ],
+  "samsung": [
+    {
+      "package": "com.samsung.android.samsungpass",
+      "name": "Samsung Pass",
+      "description": "Менеджер паролей Samsung.",
+      "safety": "Осторожно",
+      "category": "samsung"
+    },
+    {
+      "package": "com.samsung.android.bixby.agent",
+      "name": "Bixby Agent",
+      "description": "Голосовой ассистент Samsung Bixby.",
+      "safety": "Безопасно",
+      "category": "samsung"
+    },
+    {
+      "package": "com.samsung.android.bixby.wakeup",
+      "name": "Bixby Wakeup",
+      "description": "Пробуждение Bixby по голосу.",
+      "safety": "Безопасно",
+      "category": "samsung"
+    },
+    {
+      "package": "com.samsung.android.forest",
+      "name": "Samsung Forest",
+      "description": "Игра Samsung Forest.",
+      "safety": "Безопасно",
+      "category": "samsung"
+    }
+  ],
+  "realme_oppo": [
+    {
+      "package": "com.oppo.market",
+      "name": "Oppo App Market",
+      "description": "Магазин приложений Oppo.",
+      "safety": "Осторожно",
+      "category": "realme_oppo"
+    },
+    {
+      "package": "com.realme.appmarket",
+      "name": "Realme App Market",
+      "description": "Магазин приложений Realme.",
+      "safety": "Осторожно",
+      "category": "realme_oppo"
+    },
+    {
+      "package": "com.nearme.extranet",
+      "name": "Nearme Extranet",
+      "description": "Сервис распространения приложений Oppo/Realme.",
+      "safety": "Безопасно",
+      "category": "realme_oppo"
+    }
+  ],
+  "streaming_games": [
+    {
+      "package": "com.netflix.ninja",
+      "name": "Netflix",
+      "description": "Предустановленное приложение Netflix.",
+      "safety": "Безопасно",
+      "category": "streaming_games"
+    },
+    {
+      "package": "com.amazon.amazonvideo.livingroom",
+      "name": "Amazon Prime Video",
+      "description": "Предустановленное приложение Prime Video.",
+      "safety": "Безопасно",
+      "category": "streaming_games"
+    },
+    {
+      "package": "tv.lfstrm.smotreshka_stb",
+      "name": "Смотрёшка",
+      "description": "Российский онлайн-кинотеатр Смотрёшка.",
+      "safety": "Безопасно",
+      "category": "streaming_games"
+    },
+    {
+      "package": "com.yandex.browser.tv",
+      "name": "Яндекс Браузер для ТВ",
+      "description": "Браузер Яндекса для Android TV.",
+      "safety": "Безопасно",
+      "category": "streaming_games"
+    },
+    {
+      "package": "com.yodo1.crossyroad",
+      "name": "Crossy Road",
+      "description": "Предустановленная игра Crossy Road.",
+      "safety": "Безопасно",
+      "category": "streaming_games"
+    },
+    {
+      "package": "rtb.mobile.android",
+      "name": "Rutube Mobile",
+      "description": "Мобильное приложение Rutube.",
+      "safety": "Безопасно",
+      "category": "streaming_games"
+    }
+  ],
+  "homwee_changhong": [
+    {
+      "package": "com.homwee.alexacontrol",
+      "name": "Homwee Alexa Control",
+      "description": "Управление через Alexa (Homwee/Changhong).",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.aipont",
+      "name": "Homwee AiPont",
+      "description": "Сервис AiPont (Homwee/Changhong).",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.multiscreenshare",
+      "name": "Homwee MultiScreenShare",
+      "description": "Трансляция экрана на другие устройства.",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.mmp.imageplayer",
+      "name": "Homwee Image Player",
+      "description": "Просмотр изображений (Homwee).",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.synckey",
+      "name": "Homwee SyncKey",
+      "description": "Синхронизация клавиш пульта (Homwee).",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.help",
+      "name": "Homwee Help",
+      "description": "Справочная система Homwee.",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.store",
+      "name": "Homwee Store",
+      "description": "Магазин приложений Homwee.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.chinstallapk",
+      "name": "Homwee InstallAPK",
+      "description": "Установка APK через Homwee.",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.factory",
+      "name": "Homwee Factory",
+      "description": "Заводские настройки и тесты Homwee.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.dmt.upgrade",
+      "name": "Homwee DMT Upgrade",
+      "description": "Система обновлений Homwee DMT.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.upgrade",
+      "name": "Homwee Upgrade",
+      "description": "Система обновлений Homwee.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.overlay.tvservice",
+      "name": "Homwee TV Service Overlay",
+      "description": "Наложение сервисов ТВ Homwee.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.dynamicbacklight",
+      "name": "Homwee Dynamic Backlight",
+      "description": "Динамическая подсветка экрана Homwee.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.chtvmanager",
+      "name": "Homwee CH TV Manager",
+      "description": "Менеджер ТВ Changhong Homwee.",
+      "safety": "Осторожно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.mmp.fileexplorer",
+      "name": "Homwee File Explorer",
+      "description": "Проводник файлов Homwee.",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    },
+    {
+      "package": "com.homwee.mmp.screenshare",
+      "name": "Homwee ScreenShare",
+      "description": "Трансляция экрана Homwee MMP.",
+      "safety": "Безопасно",
+      "category": "homwee_changhong"
+    }
+  ]
+}
